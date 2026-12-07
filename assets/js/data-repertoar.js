@@ -1,9 +1,3 @@
-// Repertoár pro DataTable na stránce Hudba. Jeden řádek = jedna skladba na jednom nástroji.
-// nastroj:  "klavir" | "harfa" | "kytara"
-// stav:     "hraju" | "ucim" | "drive"
-// obtiznost: 1–5
-// zanr:     klíč žánru (překlad v i18n.js, "genre.*"); neznámý klíč se zobrazí tak, jak je
-// pozn:     nepovinné – "doprovod" | "rytmika" | "bez-sol" | "cast" (překlad v i18n.js, "note.*")
 const REPERTOAR = [
   { skladba: "Shallow", autor: "Lady Gaga", nastroj: "harfa", zanr: "pop", obtiznost: 2, stav: "hraju" },
   { skladba: "The Giving", autor: "Michael W. Smith", nastroj: "harfa", zanr: "christian", obtiznost: 2, stav: "hraju", pozn: "doprovod" },
@@ -34,7 +28,7 @@ const REPERTOAR = [
 
   { skladba: "River Flows in You", autor: "Yiruma", nastroj: "klavir", zanr: "neoclassical", obtiznost: 3, stav: "hraju" },
   { skladba: "River Flows in You", autor: "Yiruma", nastroj: "harfa", zanr: "neoclassical", obtiznost: 4, stav: "hraju" },
-  { skladba: "Sonata No. 16 in C major, K. 545 – 1st movement", autor: "W. A. Mozart", nastroj: "klavir", zanr: "classical", obtiznost: 3, stav: "ucim" },
+  { skladba: "Sonata No. 16 in C major, K. 545 – 1st movement", autor: "W. A. Mozart", nastroj: "klavir", zanr: "classical", obtiznost: 4, stav: "ucim" },
 
   { skladba: "One More Light", autor: "Linkin Park", nastroj: "klavir", zanr: "altrock", obtiznost: 2, stav: "hraju" },
   { skladba: "Numb", autor: "Linkin Park", nastroj: "klavir", zanr: "altrock", obtiznost: 2, stav: "hraju" },

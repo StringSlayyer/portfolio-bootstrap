@@ -1,4 +1,3 @@
-// Generováno skriptem tools/optimize-images.py – needitovat ručně.
 const FOTKY = {
  "categories": [
   {
@@ -137,8 +136,8 @@ const FOTKY = {
    "focal": "180 mm",
    "id": "galerie-mesto-img_2355",
    "title": {
-    "cs": "Hodiny na věži",
-    "en": "Tower clocks"
+    "cs": "Hodiny na Petrově",
+    "en": "Petrov Cathedral clocks"
    },
    "category": "mesto"
   },
@@ -158,8 +157,8 @@ const FOTKY = {
    "focal": "27 mm",
    "id": "galerie-mesto-img_2380",
    "title": {
-    "cs": "Gotické okno",
-    "en": "Gothic window"
+    "cs": "Katedrála sv. Petra a Pavla",
+    "en": "Cathedral of St. Peter and Paul"
    },
    "category": "mesto"
   },
@@ -242,10 +241,6 @@ const FOTKY = {
    "focal": "18 mm",
    "id": "galerie-mesto-img_2050",
    "title": {
-    "cs": "Střechy starého města",
-    "en": "Old town rooftops"
-   },
-   "place": {
     "cs": "Olomouc",
     "en": "Olomouc"
    },
@@ -268,12 +263,8 @@ const FOTKY = {
    "focal": "18 mm",
    "id": "galerie-mesto-img_2051",
    "title": {
-    "cs": "Věž nad střechami",
-    "en": "Spire above the rooftops"
-   },
-   "place": {
-    "cs": "Olomouc",
-    "en": "Olomouc"
+    "cs": "Výhled na Olomouc",
+    "en": "View over Olomouc"
    },
    "category": "mesto"
   },
@@ -293,12 +284,8 @@ const FOTKY = {
    "focal": "200 mm",
    "id": "galerie-mesto-img_2054",
    "title": {
-    "cs": "Gotická věž z dálky",
-    "en": "Gothic spire from afar"
-   },
-   "place": {
-    "cs": "Olomouc",
-    "en": "Olomouc"
+    "cs": "Věž katedrály sv. Václava",
+    "en": "Tower of St. Wenceslas Cathedral"
    },
    "category": "mesto"
   },
@@ -318,12 +305,8 @@ const FOTKY = {
    "focal": "18 mm",
    "id": "galerie-mesto-img_2061",
    "title": {
-    "cs": "Průčelí katedrály",
-    "en": "Cathedral facade"
-   },
-   "place": {
-    "cs": "Olomouc",
-    "en": "Olomouc"
+    "cs": "Katedrála sv. Václava",
+    "en": "St. Wenceslas Cathedral"
    },
    "category": "mesto"
   },
@@ -345,10 +328,6 @@ const FOTKY = {
    "title": {
     "cs": "Kamenní světci",
     "en": "Stone saints"
-   },
-   "place": {
-    "cs": "Olomouc",
-    "en": "Olomouc"
    },
    "category": "mesto"
   },
@@ -390,27 +369,6 @@ const FOTKY = {
    "title": {
     "cs": "Hvězdné nebe s meteorem",
     "en": "Starry sky with a meteor"
-   },
-   "category": "noc"
-  },
-  {
-   "src": "assets/img/galerie/noc/img_6451.webp",
-   "w": 1600,
-   "h": 1066,
-   "thumb": "assets/img/galerie/noc/img_6451-thumb.webp",
-   "tw": 600,
-   "th": 400,
-   "date": "2024-01-06",
-   "camera": "Canon EOS 4000D",
-   "lens": "EF-S18-55mm f/3.5-5.6 III",
-   "aperture": "f/3.5",
-   "shutter": "15 s",
-   "iso": 1600,
-   "focal": "18 mm",
-   "id": "galerie-noc-img_6451",
-   "title": {
-    "cs": "Orion nad krajinou",
-    "en": "Orion above the landscape"
    },
    "category": "noc"
   },
@@ -472,8 +430,8 @@ const FOTKY = {
    "focal": "27 mm",
    "id": "galerie-zvirata-b-img_7219",
    "title": {
-    "cs": "Štěně v trávě",
-    "en": "Puppy in the grass"
+    "cs": "Svoboda",
+    "en": "Freedom"
    },
    "category": "zvirata"
   },
@@ -665,8 +623,8 @@ const FOTKY = {
    "th": 337,
    "id": "galerie-mesto-ig-zamek",
    "title": {
-    "cs": "Zámek nad lesy",
-    "en": "Castle above the forest"
+    "cs": "Neuschwanstein",
+    "en": "Neuschwanstein"
    },
    "category": "mesto"
   },
@@ -707,8 +665,8 @@ const FOTKY = {
    "th": 400,
    "id": "galerie-motorky-ig-motorka-3",
    "title": {
-    "cs": "BMW na letišti",
-    "en": "BMW on the runway"
+    "cs": "BMW na cestě",
+    "en": "BMW on the road"
    },
    "featured": true,
    "category": "motorky"
@@ -827,20 +785,6 @@ const FOTKY = {
    "category": "noc"
   },
   {
-   "src": "assets/img/galerie/noc/ig-mlecna-draha-2.webp",
-   "w": 1280,
-   "h": 1600,
-   "thumb": "assets/img/galerie/noc/ig-mlecna-draha-2-thumb.webp",
-   "tw": 480,
-   "th": 600,
-   "id": "galerie-noc-ig-mlecna-draha-2",
-   "title": {
-    "cs": "Mléčná dráha nad stromy",
-    "en": "Milky Way above the trees"
-   },
-   "category": "noc"
-  },
-  {
    "src": "assets/img/galerie/noc/ig-mlecna-draha-3.webp",
    "w": 1440,
    "h": 960,
@@ -865,20 +809,6 @@ const FOTKY = {
    "title": {
     "cs": "Souhvězdí Orion",
     "en": "Orion constellation"
-   },
-   "category": "noc"
-  },
-  {
-   "src": "assets/img/galerie/noc/ig-star-trails-2.webp",
-   "w": 1440,
-   "h": 960,
-   "thumb": "assets/img/galerie/noc/ig-star-trails-2-thumb.webp",
-   "tw": 600,
-   "th": 400,
-   "id": "galerie-noc-ig-star-trails-2",
-   "title": {
-    "cs": "Star trails za soumraku",
-    "en": "Star trails at dusk"
    },
    "category": "noc"
   },
@@ -957,20 +887,6 @@ const FOTKY = {
    "category": "polarni-zare"
   },
   {
-   "src": "assets/img/galerie/polarni-zare/ig-polarni-zare-3.webp",
-   "w": 1600,
-   "h": 1067,
-   "thumb": "assets/img/galerie/polarni-zare/ig-polarni-zare-3-thumb.webp",
-   "tw": 600,
-   "th": 400,
-   "id": "galerie-polarni-zare-ig-polarni-zare-3",
-   "title": {
-    "cs": "Polární záře a osamělý strom",
-    "en": "Aurora and a lone tree"
-   },
-   "category": "polarni-zare"
-  },
-  {
    "src": "assets/img/galerie/polarni-zare/ig-polarni-zare-4.webp",
    "w": 1600,
    "h": 1067,
@@ -983,34 +899,6 @@ const FOTKY = {
     "en": "Aurora between the trees"
    },
    "category": "polarni-zare"
-  },
-  {
-   "src": "assets/img/galerie/polarni-zare/ig-polarni-zare-5.webp",
-   "w": 1600,
-   "h": 1067,
-   "thumb": "assets/img/galerie/polarni-zare/ig-polarni-zare-5-thumb.webp",
-   "tw": 600,
-   "th": 400,
-   "id": "galerie-polarni-zare-ig-polarni-zare-5",
-   "title": {
-    "cs": "Fialové nebe nad věží",
-    "en": "Purple sky above the tower"
-   },
-   "category": "polarni-zare"
-  },
-  {
-   "src": "assets/img/galerie/priroda/ig-chrastavec.webp",
-   "w": 1080,
-   "h": 720,
-   "thumb": "assets/img/galerie/priroda/ig-chrastavec-thumb.webp",
-   "tw": 600,
-   "th": 400,
-   "id": "galerie-priroda-ig-chrastavec",
-   "title": {
-    "cs": "Fialový luční květ",
-    "en": "Purple meadow flower"
-   },
-   "category": "priroda"
   },
   {
    "src": "assets/img/galerie/priroda/ig-kapka.webp",
@@ -1178,8 +1066,8 @@ const FOTKY = {
    "th": 400,
    "id": "galerie-zvirata-ig-pes-3",
    "title": {
-    "cs": "Pes ve skoku",
-    "en": "Dog mid-jump"
+    "cs": "Příprava na skok",
+    "en": "Getting ready to jump"
    },
    "category": "zvirata"
   },
@@ -1192,8 +1080,8 @@ const FOTKY = {
    "th": 400,
    "id": "galerie-zvirata-ig-pes-4",
    "title": {
-    "cs": "Chycený míč",
-    "en": "Catching the ball"
+    "cs": "Skok za míčem",
+    "en": "Leaping for the ball"
    },
    "featured": true,
    "category": "zvirata"

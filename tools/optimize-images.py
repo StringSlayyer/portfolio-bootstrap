@@ -227,7 +227,6 @@ def main():
 
     DATA_JS.parent.mkdir(parents=True, exist_ok=True)
     DATA_JS.write_text(
-        "// Generováno skriptem tools/optimize-images.py – needitovat ručně.\n"
         "const FOTKY = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n",
         encoding="utf-8",
     )

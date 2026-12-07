@@ -27,7 +27,6 @@
 <body>
   <a class="skip-link visually-hidden-focusable" href="#main" data-i18n="common.skip">Přeskočit na obsah</a>
 
-  <!-- Navbar + offcanvas menu -->
   <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg" aria-label="Hlavní navigace" data-i18n-attr="aria-label:common.mainNav">
       <div class="container">
@@ -97,7 +96,6 @@
 
     <section class="section-tight" aria-label="Seznam projektů" data-i18n-attr="aria-label:projects.listLabel">
       <div class="container">
-        <!-- Taby: Práce / Open source / Škola -->
         <ul class="nav nav-pills tab-scroll mb-4" id="projectTabs" role="tablist">
           <li class="nav-item" role="presentation">
             <button class="nav-link active" id="tab-work" data-bs-toggle="pill" data-bs-target="#pane-work" type="button" role="tab" aria-controls="pane-work" aria-selected="true"><i class="bi bi-briefcase" aria-hidden="true"></i><span data-i18n="projects.tabWork">Práce</span></button>
@@ -129,7 +127,7 @@
                     </div>
                     <div class="col-lg-4">
                       <ul class="project-list">
-                        <li><span data-i18n="projects.vRole">Role</span><span>Co-founder, VR Engineer</span></li>
+                        <li><span data-i18n="projects.vRole">Role</span><span>Co-founder, Lead VR Engineer</span></li>
                         <li><span data-i18n="projects.vTeam">Tým</span><span data-i18n="projects.vTeamValue">4 lidé</span></li>
                         <li><span data-i18n="projects.vPlatform">Platforma</span><span>Meta Quest 3 / 3S</span></li>
                         <li><span data-i18n="projects.vEngine">Engine</span><span>Unity</span></li>
@@ -241,6 +239,7 @@
                   <div class="d-flex flex-wrap gap-2 mb-4" data-project-tech="ateliery"></div>
                   <div class="d-flex flex-wrap gap-2 mt-auto">
                     <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="ateliery"><i class="bi bi-info-circle" aria-hidden="true"></i><span data-i18n="projects.detail">Detail projektu</span></button>
+                    <a class="btn btn-outline-primary" href="https://ateliery-zlin.cz/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>ateliery-zlin.cz</a>
                   </div>
                 </article>
               </div>
@@ -264,7 +263,6 @@
     </section>
   </main>
 
-  <!-- Modal: detail projektu -->
   <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable modal-fullscreen-sm-down">
       <div class="modal-content">
@@ -291,15 +289,14 @@
     </div>
   </div>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="row g-4 align-items-center text-center text-md-start">
-        <div class="col-md-6 col-lg-4">
+        <div class="col-md-6 col-lg">
           <a class="logo" href="index.html">Samuel Žárský<span class="accent">.</span></a>
           <p class="text-secondary small mb-0 mt-1">&copy; 2026 Samuel Žárský · <span data-i18n="footer.note">Vývojář, hudebník, fotograf</span></p>
         </div>
-        <nav class="col-lg-4 d-none d-lg-block" aria-label="Mapa webu" data-i18n-attr="aria-label:footer.sitemap">
+        <nav class="col-lg-auto d-none d-lg-block" aria-label="Mapa webu" data-i18n-attr="aria-label:footer.sitemap">
           <ul class="footer-sitemap list-unstyled mb-0">
             <li><a href="index.html" data-i18n="nav.home">Domů</a></li>
             <li><a href="o-mne.html" data-i18n="nav.about">O mně</a></li>
@@ -309,7 +306,7 @@
             <li><a href="kontakt.html" data-i18n="nav.contact">Kontakt</a></li>
           </ul>
         </nav>
-        <div class="col-md-6 col-lg-4 d-flex justify-content-center justify-content-md-end">
+        <div class="col-md-6 col-lg d-flex justify-content-center justify-content-md-end">
           <ul class="social-links list-unstyled mb-0">
                 <li><a class="btn-icon" href="https://github.com/StringSlayyer" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a></li>
                 <li><a class="btn-icon" href="https://www.youtube.com/@samuelzarsky666" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a></li>

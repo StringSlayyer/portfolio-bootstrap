@@ -27,7 +27,6 @@
 <body>
   <a class="skip-link visually-hidden-focusable" href="#main" data-i18n="common.skip">Přeskočit na obsah</a>
 
-  <!-- Navbar + offcanvas menu -->
   <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg" aria-label="Hlavní navigace" data-i18n-attr="aria-label:common.mainNav">
       <div class="container">
@@ -95,7 +94,6 @@
       </div>
     </div>
 
-    <!-- Galerie: filtry + masonry -->
     <section class="section-tight" aria-labelledby="galleryTitle">
       <div class="container">
         <h2 id="galleryTitle" class="visually-hidden" data-i18n="photo.galleryTitle">Galerie</h2>
@@ -105,7 +103,6 @@
       </div>
     </section>
 
-    <!-- Instagram -->
     <section class="section-tight border-top" aria-labelledby="igTitle">
       <div class="container">
         <div class="cta-box d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-4" data-reveal>
@@ -115,17 +112,10 @@
           </div>
           <a class="btn btn-primary flex-shrink-0" href="https://www.instagram.com/samuel_zarsky/" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i><span data-i18n="common.moreOnIg">Více na Instagramu</span></a>
         </div>
-        <!--
-          Instagram embed (např. post s polární září):
-          1. Na instagram.com otevřete post → tři tečky (…) → „Vložit“ (Embed) → „Kopírovat kód pro vložení“.
-          2. Vložte kód sem místo tohoto komentáře. Skript embed.js stačí na stránce jen jednou.
-          3. Pro hezčí layout obalte kód do: <div class="col-md-6 col-lg-4"> … </div> uvnitř <div class="row g-4 mt-4"> … </div>
-        -->
       </div>
     </section>
   </main>
 
-  <!-- Modal: detail fotky -->
   <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalTitle" aria-hidden="true">
     <div class="modal-dialog modal-xl modal-dialog-centered modal-fullscreen-md-down">
       <div class="modal-content">
@@ -148,15 +138,14 @@
     </div>
   </div>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="row g-4 align-items-center text-center text-md-start">
-        <div class="col-md-6 col-lg-4">
+        <div class="col-md-6 col-lg">
           <a class="logo" href="index.html">Samuel Žárský<span class="accent">.</span></a>
           <p class="text-secondary small mb-0 mt-1">&copy; 2026 Samuel Žárský · <span data-i18n="footer.note">Vývojář, hudebník, fotograf</span></p>
         </div>
-        <nav class="col-lg-4 d-none d-lg-block" aria-label="Mapa webu" data-i18n-attr="aria-label:footer.sitemap">
+        <nav class="col-lg-auto d-none d-lg-block" aria-label="Mapa webu" data-i18n-attr="aria-label:footer.sitemap">
           <ul class="footer-sitemap list-unstyled mb-0">
             <li><a href="index.html" data-i18n="nav.home">Domů</a></li>
             <li><a href="o-mne.html" data-i18n="nav.about">O mně</a></li>
@@ -166,7 +155,7 @@
             <li><a href="kontakt.html" data-i18n="nav.contact">Kontakt</a></li>
           </ul>
         </nav>
-        <div class="col-md-6 col-lg-4 d-flex justify-content-center justify-content-md-end">
+        <div class="col-md-6 col-lg d-flex justify-content-center justify-content-md-end">
           <ul class="social-links list-unstyled mb-0">
                 <li><a class="btn-icon" href="https://github.com/StringSlayyer" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a></li>
                 <li><a class="btn-icon" href="https://www.youtube.com/@samuelzarsky666" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a></li>

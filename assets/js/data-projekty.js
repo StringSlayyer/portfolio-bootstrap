@@ -5,21 +5,23 @@ const PROJEKTY = {
     links: [{ url: "https://viademy.com", icon: "bi-box-arrow-up-right", label: "viademy.com" }],
     cs: {
       title: "Viademy",
-      meta: "Co-founder & VR Engineer · startup · 2026 – dosud",
-      short: "Výuka dějepisu ve virtuální realitě pro základní školy. Vyvíjím VR aplikaci v Unity pro Meta Quest 3 a 3S.",
+      meta: "Co-founder & Lead VR Engineer · startup · 2026 – dosud",
+      short: "Dějepis, který si děti opravdu zažijí: VR výuka pro základní školy. Vyvíjím VR aplikaci v Unity pro Meta Quest 3 a 3S.",
       detail: [
-        "Viademy je startup, který vyvíjí edukativní VR platformu pro základní školy. Žáci v týmech procházejí historické světy ve virtuální realitě. Jeden člen týmu je v headsetu a ostatní mu pomáhají s pracovními listy a tabletem. Učitel řídí hodinu z prohlížeče. První hotová lekce zavede třídu do starověkého Egypta.",
-        "Jako spoluzakladatel a VR Engineer mám na starosti vývoj samotné VR aplikace v Unity. Cílíme primárně na headsety Meta Quest 3 a 3S.",
+        "Viademy mění způsob, jakým se děti učí dějepis. Většina z nich nikdy neuvidí pyramidy v Egyptě, ve virtuální realitě je ale můžou opravdu zažít. VR ve školství rychle roste, většina řešení se ale zaměřuje na matematiku a přírodní vědy. Pro dějepis skoro nic neexistuje.",
+        "Žáci v týmech procházejí historické světy: jeden je v headsetu a ostatní mu pomáhají s pracovními listy a tabletem, učitel řídí hodinu z prohlížeče. První hotová lekce zavede třídu do starověkého Egypta. Vyzkoušeli jsme ji v deseti českých školách a všechny o ni projevily zájem.",
+        "Jako spoluzakladatel a Lead VR Engineer mám na starosti vývoj samotné VR aplikace v Unity. Cílíme primárně na headsety Meta Quest 3 a 3S.",
         "Jsme čtyřčlenný tým: CEO, kolega, který má na starosti komunikaci se školami a webovou platformu, grafik a já na VR aplikaci."
       ]
     },
     en: {
       title: "Viademy",
-      meta: "Co-founder & VR Engineer · startup · 2026 – present",
-      short: "History lessons in virtual reality for primary schools. I build the VR app in Unity for Meta Quest 3 and 3S.",
+      meta: "Co-founder & Lead VR Engineer · startup · 2026 – present",
+      short: "History that kids actually experience: VR lessons for primary schools. I build the VR app in Unity for Meta Quest 3 and 3S.",
       detail: [
-        "Viademy is a startup building an educational VR platform for primary schools. Students explore historical worlds in teams: one of them wears the headset while the others help with worksheets and a tablet, and the teacher runs the lesson from a browser. The first finished lesson takes the class to Ancient Egypt.",
-        "As co-founder and VR Engineer I am responsible for developing the VR application itself in Unity. Our primary targets are the Meta Quest 3 and 3S headsets.",
+        "Viademy is changing how children learn history. Most kids will never see the pyramids in Egypt, but in virtual reality they can actually experience them. VR in education is growing fast, yet most solutions focus on maths and science. There is virtually nothing built for history.",
+        "Students explore historical worlds in teams: one of them wears the headset while the others help with worksheets and a tablet, and the teacher runs the lesson from a browser. The first finished lesson takes the class to Ancient Egypt. We have tested it in ten Czech schools and every one of them showed interest.",
+        "As co-founder and Lead VR Engineer I am responsible for developing the VR application itself in Unity. Our primary targets are the Meta Quest 3 and 3S headsets.",
         "We are a team of four: the CEO, a colleague handling communication with schools and the web platform, a graphic designer, and me on the VR app."
       ]
     }
@@ -209,26 +211,24 @@ const PROJEKTY = {
 
   ateliery: {
     icon: "bi-film",
-    tech: ["Next.js", "Tailwind CSS", "3D", "Git"],
-    links: [],
+    tech: ["Next.js", "Tailwind CSS", "Git"],
+    links: [{ url: "https://ateliery-zlin.cz/", icon: "bi-box-arrow-up-right", label: "ateliery-zlin.cz" }],
     cs: {
       title: "Filmové ateliéry Zlín",
       meta: "Školní týmový projekt · 13 studentů · 2025",
-      short: "Prezentační web s 3D prvky pro Filmové ateliéry Zlín. Kódoval jsem UI komponenty v Next.js a Tailwind CSS.",
+      short: "Prezentační web pro Filmové ateliéry Zlín. Vytvářel jsem podstránky s detaily jednotlivých budov areálu v Next.js a Tailwind CSS.",
       detail: [
-        "Týmový projekt 13 studentů pro Filmové ateliéry Zlín. Cílem byla vizuálně atraktivní prezentace s náročnými 3D prvky.",
-        "Měl jsem na starosti UI komponenty v Next.js. Hlídal jsem, aby web zůstal stabilní a rychlý i po integraci 3D modelů, které dodávali kolegové.",
-        "Design jsem realizoval v Tailwind CSS, aby byl kód čistý a snadno rozšiřitelný."
+        "Týmový projekt 13 studentů: nový prezentační web pro Filmové ateliéry Zlín.",
+        "Mojí částí byly podstránky s detaily jednotlivých budov areálu, například FilmLab. Postavil jsem je v Next.js a nastyloval v Tailwind CSS podle společného designu webu."
       ]
     },
     en: {
       title: "Filmové ateliéry Zlín",
       meta: "School team project · 13 students · 2025",
-      short: "A showcase website with 3D elements for the Zlín film studios. I coded the UI components in Next.js and Tailwind CSS.",
+      short: "A showcase website for the Zlín film studios. I built subpages with details of individual buildings in the studio complex in Next.js and Tailwind CSS.",
       detail: [
-        "A team project of 13 students for Filmové ateliéry Zlín (Zlín Film Studios). The goal was a visually striking presentation with demanding 3D elements.",
-        "I was responsible for the UI components in Next.js and made sure the site stayed stable and fast even after integrating the 3D models delivered by teammates.",
-        "I implemented the design in Tailwind CSS to keep the code clean and easy to extend."
+        "A team project of 13 students: a new showcase website for Filmové ateliéry Zlín (Zlín Film Studios).",
+        "My part was the subpages with details of individual buildings in the complex, such as FilmLab. I built them in Next.js and styled them with Tailwind CSS following the site's shared design."
       ]
     }
   }

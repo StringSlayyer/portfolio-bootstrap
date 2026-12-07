@@ -21,7 +21,6 @@
     return node;
   }
 
-  /* ===== Motiv ===== */
   function applyTheme(theme) {
     html.setAttribute("data-bs-theme", theme);
     const meta = $('meta[name="theme-color"]');
@@ -42,7 +41,6 @@
   );
   applyTheme(html.getAttribute("data-bs-theme") === "light" ? "light" : "dark");
 
-  /* ===== Animace při scrollu ===== */
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reduceMotion && "IntersectionObserver" in window) {
     const io = new IntersectionObserver(
@@ -60,7 +58,6 @@
     });
   }
 
-  /* ===== Fotky: společné ===== */
   const PHOTOS = typeof FOTKY !== "undefined" ? FOTKY : null;
   const photoTitle = (p) => (p.title ? p.title[lang()] || p.title.cs : p.id);
   const catLabel = (id) => {
@@ -76,7 +73,6 @@
     return btn;
   }
 
-  /* ===== Modal: detail fotky ===== */
   const photoModalEl = $("#photoModal");
   const photoModal = photoModalEl ? bootstrap.Modal.getOrCreateInstance(photoModalEl) : null;
   let modalList = [];
@@ -127,7 +123,6 @@
     });
   }
 
-  /* ===== Homepage: carousel jako náhled galerie ===== */
   const heroSlides = $("#heroSlides");
   let heroList = [];
 
@@ -172,7 +167,6 @@
 
   buildHero();
 
-  /* ===== Galerie: filtry + masonry ===== */
   const gallery = $("#gallery");
   const filters = $("#galleryFilters");
   let activeCat = "all";
@@ -200,7 +194,6 @@
     $("#galleryCount").textContent = t("photo.count", { n: list.length });
   }
 
-  /* ===== DataTables ===== */
   const tables = {};
 
   function initTable(id, options) {
@@ -243,7 +236,6 @@
     });
   }
 
-  /* ===== Projekty: karty + modal ===== */
   const PROJECTS = typeof PROJEKTY !== "undefined" ? PROJEKTY : null;
   let currentProject = null;
 
@@ -280,7 +272,6 @@
     });
   }
 
-  /* ===== Formulář ===== */
   const form = $("#contactForm");
   if (form) {
     const message = $("#message");
@@ -353,7 +344,6 @@
     updateCounter();
   }
 
-  /* ===== Jazyk: překreslení dynamického obsahu ===== */
   document.addEventListener("langchange", () => {
     renderGallery();
     renderProjectCards();

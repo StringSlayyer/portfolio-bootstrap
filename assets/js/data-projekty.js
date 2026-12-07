@@ -11,7 +11,7 @@ const PROJEKTY = {
         "Viademy mění způsob, jakým se děti učí dějepis. Většina z nich nikdy neuvidí pyramidy v Egyptě, ve virtuální realitě je ale můžou opravdu zažít. VR ve školství rychle roste, většina řešení se ale zaměřuje na matematiku a přírodní vědy. Pro dějepis skoro nic neexistuje.",
         "Žáci v týmech procházejí historické světy: jeden je v headsetu a ostatní mu pomáhají s pracovními listy a tabletem, učitel řídí hodinu z prohlížeče. První hotová lekce zavede třídu do starověkého Egypta. Vyzkoušeli jsme ji v deseti českých školách a všechny o ni projevily zájem.",
         "Jako spoluzakladatel a Lead VR Engineer mám na starosti vývoj samotné VR aplikace v Unity. Cílíme primárně na headsety Meta Quest 3 a 3S.",
-        "Jsme čtyřčlenný tým: CEO, kolega, který má na starosti komunikaci se školami a webovou platformu, grafik a já na VR aplikaci."
+        "Jsme šestičlenný tým: CEO, kolega, který má na starosti komunikaci se školami a webovou platformu, grafik, VR vývojář, webový vývojář a já, který vede vývoj VR aplikace. Jako ve startupu ale každý dělá trochu všechno."
       ]
     },
     en: {
@@ -22,7 +22,7 @@ const PROJEKTY = {
         "Viademy is changing how children learn history. Most kids will never see the pyramids in Egypt, but in virtual reality they can actually experience them. VR in education is growing fast, yet most solutions focus on maths and science. There is virtually nothing built for history.",
         "Students explore historical worlds in teams: one of them wears the headset while the others help with worksheets and a tablet, and the teacher runs the lesson from a browser. The first finished lesson takes the class to Ancient Egypt. We have tested it in ten Czech schools and every one of them showed interest.",
         "As co-founder and Lead VR Engineer I am responsible for developing the VR application itself in Unity. Our primary targets are the Meta Quest 3 and 3S headsets.",
-        "We are a team of four: the CEO, a colleague handling communication with schools and the web platform, a graphic designer, and me on the VR app."
+        "We are a team of six: the CEO, a colleague handling communication with schools and the web platform, a graphic designer, a VR developer, a web developer, and me leading the VR app development. As in any startup, though, everyone does a bit of everything."
       ]
     }
   },

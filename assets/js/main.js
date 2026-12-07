@@ -90,15 +90,15 @@
     const media = $("#photoModalMedia");
     media.replaceChildren(el("img", { src: p.src, width: p.w, height: p.h, alt: photoTitle(p) }));
 
-    const rows = [["exif.date", formatDate(p.date)]];
-    if (p.place) rows.push(["exif.place", p.place[lang()] || p.place.cs]);
-    rows.push(
+    const rows = [
+      ["exif.date", formatDate(p.date)],
+      ["exif.place", p.place ? p.place[lang()] || p.place.cs : ""],
       ["exif.camera", p.camera], ["exif.lens", p.lens], ["exif.aperture", p.aperture],
-      ["exif.shutter", p.shutter], ["exif.iso", p.iso], ["exif.focal", p.focal]
-    );
-    $("#photoModalExif").replaceChildren(
-      ...rows.map(([k, v]) => el("div", {}, [el("dt", { text: t(k) }), el("dd", { text: v || t("exif.unknown") })]))
-    );
+      ["exif.shutter", p.shutter], ["exif.iso", p.iso], ["exif.focal", p.focal],
+    ].filter(([, v]) => v);
+    const exif = $("#photoModalExif");
+    exif.replaceChildren(...rows.map(([k, v]) => el("div", {}, [el("dt", { text: t(k) }), el("dd", { text: String(v) })])));
+    exif.classList.toggle("d-none", rows.length === 0);
     const multi = modalList.length > 1;
     $("#photoPrev").classList.toggle("invisible", !multi);
     $("#photoNext").classList.toggle("invisible", !multi);
@@ -127,17 +127,50 @@
     });
   }
 
-  /* ===== Homepage: výběr fotek ===== */
-  const featuredGrid = $("#featuredGrid");
-  function renderFeatured() {
-    if (!featuredGrid || !PHOTOS) return;
-    let list = PHOTOS.gallery.filter((p) => p.featured);
-    if (list.length < 12) list = list.concat(PHOTOS.gallery.filter((p) => !p.featured));
-    list = list.slice(0, 8);
-    featuredGrid.replaceChildren(
-      ...list.map((p, i) => el("div", { class: i < 6 ? "col" : "col d-none d-md-block d-lg-none" }, [photoTile(p, list, i)]))
+  /* ===== Homepage: carousel jako náhled galerie ===== */
+  const heroSlides = $("#heroSlides");
+  let heroList = [];
+
+  function buildHero() {
+    if (!heroSlides || !PHOTOS) return;
+    const featured = PHOTOS.gallery.filter((p) => p.featured);
+    heroList = (featured.length ? featured : PHOTOS.gallery).slice(0, 12);
+    heroSlides.replaceChildren(
+      ...heroList.map((p, i) => {
+        const btn = el("button", { type: "button", class: "hero-slide" }, [
+          el("img", { src: p.src, width: p.w, height: p.h, alt: "", loading: i === 0 ? null : "lazy" }),
+        ]);
+        btn.addEventListener("click", () => openPhoto(heroList, i));
+        return el("div", { class: `carousel-item${i === 0 ? " active" : ""}` }, [
+          btn,
+          el("div", { class: "carousel-caption" }, [el("p"), el("small")]),
+        ]);
+      })
+    );
+    $("#heroIndicators").replaceChildren(
+      ...heroList.map((_, i) => el("button", {
+        type: "button",
+        "data-bs-target": "#heroCarousel",
+        "data-bs-slide-to": String(i),
+        class: i === 0 ? "active" : null,
+        "aria-current": i === 0 ? "true" : null,
+      }))
     );
   }
+
+  function updateHeroTexts() {
+    if (!heroSlides) return;
+    $$(".carousel-item", heroSlides).forEach((item, i) => {
+      const p = heroList[i];
+      $("img", item).alt = photoTitle(p);
+      $(".hero-slide", item).setAttribute("aria-label", `${t("photo.open")}: ${photoTitle(p)}`);
+      $(".carousel-caption p", item).textContent = photoTitle(p);
+      $(".carousel-caption small", item).textContent = catLabel(p.category);
+    });
+    $$("#heroIndicators button").forEach((b, i) => b.setAttribute("aria-label", t("common.slide", { n: i + 1 })));
+  }
+
+  buildHero();
 
   /* ===== Galerie: filtry + masonry ===== */
   const gallery = $("#gallery");
@@ -180,44 +213,6 @@
     tables[id] = new DataTable(table, Object.assign({ responsive: true, pageLength: 10, lengthMenu: [5, 10, 25, 50], language: DT_LANG[lang()] }, options));
   }
 
-  function initPhotoTable() {
-    if (!PHOTOS) return;
-    const list = PHOTOS.gallery;
-    initTable("photoTable", {
-      data: list,
-      order: [[3, "desc"]],
-      columns: [
-        { data: null, title: t("exif.preview"), orderable: false, searchable: false, className: "all",
-          render: (d, type, p) => (type === "display" ? `<img class="dt-thumb" src="${escapeHtml(p.thumb)}" width="64" height="44" alt="" loading="lazy">` : "") },
-        { data: null, title: t("exif.title"), className: "all",
-          render: (d, type, p) => (type === "display"
-            ? `<button type="button" class="btn btn-link p-0 text-start" data-photo="${escapeHtml(p.id)}">${escapeHtml(photoTitle(p))}</button>`
-            : photoTitle(p)) },
-        { data: "category", title: t("exif.category"), render: (d) => catLabel(d) },
-        { data: "date", title: t("exif.date"), defaultContent: "", render: (d, type) => (type === "display" || type === "filter" ? formatDate(d) : d || "") },
-        { data: "camera", title: t("exif.camera"), defaultContent: "–" },
-        { data: "lens", title: t("exif.lens"), defaultContent: "–" },
-        { data: "aperture", title: t("exif.aperture"), defaultContent: "–" },
-        { data: "shutter", title: t("exif.shutter"), defaultContent: "–" },
-        { data: "iso", title: t("exif.iso"), defaultContent: "–" },
-        { data: "focal", title: t("exif.focal"), defaultContent: "–" },
-      ],
-      createdRow: (row) => row.classList.add("row-clickable"),
-    });
-  }
-
-  const photoTableEl = $("#photoTable");
-  if (photoTableEl && PHOTOS) {
-    photoTableEl.addEventListener("click", (e) => {
-      if (e.target.closest(".dtr-control, li[data-dtr-index]") && !e.target.closest("[data-photo]")) return;
-      const tr = e.target.closest("tbody tr");
-      if (!tr || tr.classList.contains("child") || !tables.photoTable) return;
-      const data = tables.photoTable.row(tr).data();
-      if (!data) return;
-      openPhoto(PHOTOS.gallery, PHOTOS.gallery.indexOf(data));
-    });
-  }
-
   function initRepertoireTable() {
     if (typeof REPERTOAR === "undefined") return;
     const stateClass = { hraju: "badge-skill badge-accent", ucim: "badge-skill", drive: "badge-skill" };
@@ -231,7 +226,11 @@
             if (type !== "display") return note ? `${d} ${note}` : d;
             return escapeHtml(d) + (note ? `<small class="d-block text-secondary">${escapeHtml(note)}</small>` : "");
           } },
-        { data: "autor", title: t("rep.author") },
+        { data: "autor", title: t("rep.author"),
+          render: (d) => {
+            const hymn = /^zpěvník Zpívejme Hospodinu, č\. (\d+)$/.exec(d || "");
+            return hymn ? t("rep.hymnal", { n: hymn[1] }) : d;
+          } },
         { data: "nastroj", title: t("rep.instrument"), render: (d) => t("rep." + d) },
         { data: "zanr", title: t("rep.period"), defaultContent: "", render: (d) => (d ? t("genre." + d).replace(/^genre\./, "") : "") },
         { data: "obtiznost", title: t("rep.level"),
@@ -356,12 +355,11 @@
 
   /* ===== Jazyk: překreslení dynamického obsahu ===== */
   document.addEventListener("langchange", () => {
-    renderFeatured();
     renderGallery();
     renderProjectCards();
     if (currentProject) renderProjectModal();
     if (photoModalEl && photoModalEl.classList.contains("show")) renderPhotoModal();
-    initPhotoTable();
+    updateHeroTexts();
     initRepertoireTable();
   });
 

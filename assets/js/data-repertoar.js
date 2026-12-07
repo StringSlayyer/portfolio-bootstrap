@@ -14,17 +14,17 @@ const REPERTOAR = [
   { skladba: "Fade to Black", autor: "Metallica", nastroj: "klavir", zanr: "metal", obtiznost: 3, stav: "hraju" },
 
   { skladba: "Gott ist im Regen", autor: "Schwarzer Engel", nastroj: "harfa", zanr: "gothic", obtiznost: 3, stav: "hraju" },
-  { skladba: "Gott ist im Regen", autor: "Schwarzer Engel", nastroj: "klavir", zanr: "gothic", obtiznost: 3, stav: "hraju" },
+  { skladba: "Gott ist im Regen", autor: "Schwarzer Engel", nastroj: "klavir", zanr: "gothic", obtiznost: 2, stav: "hraju" },
 
-  { skladba: "Snuff", autor: "Slipknot", nastroj: "harfa", zanr: "metal", obtiznost: 2, stav: "hraju" },
-  { skladba: "Snuff", autor: "Slipknot", nastroj: "klavir", zanr: "metal", obtiznost: 2, stav: "hraju" },
+  { skladba: "Snuff", autor: "Slipknot", nastroj: "harfa", zanr: "metal", obtiznost: 4, stav: "hraju" },
+  { skladba: "Snuff", autor: "Slipknot", nastroj: "klavir", zanr: "metal", obtiznost: 3, stav: "hraju" },
   { skladba: "Nero Forte", autor: "Slipknot", nastroj: "kytara", zanr: "metal", obtiznost: 3, stav: "hraju" },
 
-  { skladba: "Bohemian Rhapsody", autor: "Queen", nastroj: "klavir", zanr: "rock", obtiznost: 4, stav: "hraju" },
+  { skladba: "Bohemian Rhapsody", autor: "Queen", nastroj: "klavir", zanr: "rock", obtiznost: 3, stav: "hraju" },
   { skladba: "Dil Gaia", autor: "Omnia", nastroj: "harfa", zanr: "folk", obtiznost: 3, stav: "hraju" },
   { skladba: "Wind of Change", autor: "Scorpions", nastroj: "harfa", zanr: "rock", obtiznost: 2, stav: "hraju" },
 
-  { skladba: "Minuet in G major", autor: "J. S. Bach", nastroj: "harfa", zanr: "baroque", obtiznost: 1, stav: "drive" },
+  { skladba: "Minuet in G major", autor: "J. S. Bach", nastroj: "harfa", zanr: "baroque", obtiznost: 2, stav: "drive" },
   { skladba: "Jesu, Joy of Man's Desiring", autor: "J. S. Bach", nastroj: "harfa", zanr: "baroque", obtiznost: 3, stav: "drive" },
   { skladba: "Fairytale", autor: "Enya", nastroj: "harfa", zanr: "newage", obtiznost: 2, stav: "drive" },
 
@@ -33,7 +33,7 @@ const REPERTOAR = [
   { skladba: "Lachryma", autor: "Ghost", nastroj: "kytara", zanr: "rock", obtiznost: 3, stav: "hraju" },
 
   { skladba: "River Flows in You", autor: "Yiruma", nastroj: "klavir", zanr: "neoclassical", obtiznost: 3, stav: "hraju" },
-  { skladba: "River Flows in You", autor: "Yiruma", nastroj: "harfa", zanr: "neoclassical", obtiznost: 3, stav: "hraju" },
+  { skladba: "River Flows in You", autor: "Yiruma", nastroj: "harfa", zanr: "neoclassical", obtiznost: 4, stav: "hraju" },
   { skladba: "Sonata No. 16 in C major, K. 545 – 1st movement", autor: "W. A. Mozart", nastroj: "klavir", zanr: "classical", obtiznost: 3, stav: "ucim" },
 
   { skladba: "One More Light", autor: "Linkin Park", nastroj: "klavir", zanr: "altrock", obtiznost: 2, stav: "hraju" },
@@ -55,6 +55,22 @@ const REPERTOAR = [
   { skladba: "Du riechst so gut", autor: "Rammstein", nastroj: "kytara", zanr: "ndh", obtiznost: 2, stav: "hraju" },
   { skladba: "Waidmanns Heil", autor: "Rammstein", nastroj: "kytara", zanr: "ndh", obtiznost: 2, stav: "hraju" },
 
-  { skladba: "Die Havarie", autor: "Kanonenfieber", nastroj: "kytara", zanr: "blackdeath", obtiznost: 3, stav: "hraju" },
-  { skladba: "Kampf und Sturm", autor: "Kanonenfieber", nastroj: "kytara", zanr: "blackdeath", obtiznost: 3, stav: "hraju" }
+  { skladba: "Die Havarie", autor: "Kanonenfieber", nastroj: "kytara", zanr: "blackdeath", obtiznost: 4, stav: "hraju" },
+  { skladba: "Kampf und Sturm", autor: "Kanonenfieber", nastroj: "kytara", zanr: "blackdeath", obtiznost: 3, stav: "hraju" },
+
+  { skladba: "Loď", autor: "J. Černohorský", nastroj: "harfa", zanr: "christian", obtiznost: 2, stav: "hraju", pozn: "doprovod" },
+  { skladba: "Ten déšť jsi Ty", autor: "–", nastroj: "harfa", zanr: "christian", obtiznost: 2, stav: "hraju", pozn: "doprovod" },
+  { skladba: "Oceans (Where Feet May Fail)", autor: "Hillsong United", nastroj: "harfa", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Jak zřídlo vody živé", autor: "zpěvník Zpívejme Hospodinu, č. 181", nastroj: "harfa", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Jak zřídlo vody živé", autor: "zpěvník Zpívejme Hospodinu, č. 181", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Jistota vzácná", autor: "zpěvník Zpívejme Hospodinu, č. 183", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Jakou jistotu, jakou radost mám", autor: "zpěvník Zpívejme Hospodinu, č. 175", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Blíž tobě, Bože můj", autor: "zpěvník Zpívejme Hospodinu, č. 225", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Blíž tobě blíže, Ježíši můj", autor: "zpěvník Zpívejme Hospodinu, č. 226", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Dnes díku zpěv zní", autor: "zpěvník Zpívejme Hospodinu, č. 37", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Když kol tebe", autor: "zpěvník Zpívejme Hospodinu, č. 203", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Kdož jste Boží bojovníci", autor: "zpěvník Zpívejme Hospodinu, č. 21", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Mám bibli svatou", autor: "zpěvník Zpívejme Hospodinu, č. 105", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Pojď k Spasiteli", autor: "zpěvník Zpívejme Hospodinu, č. 327", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" },
+  { skladba: "Sobota krásná", autor: "zpěvník Zpívejme Hospodinu, č. 285", nastroj: "klavir", zanr: "christian", obtiznost: 2, stav: "hraju" }
 ];

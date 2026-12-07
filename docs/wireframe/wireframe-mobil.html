@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio – mobilní wireframe homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <style>
+    @page mobile { size: 390px 2480px; margin: 0; }
+    @page menu { size: 390px 844px; margin: 0; }
+    @page desc { size: 640px 1470px; margin: 0; }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #121212; }
+    body { font-family: "Inter", system-ui, sans-serif; color: #E6E6E6; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .serif { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; }
+
+    .page-mobile { page: mobile; width: 390px; min-height: 2480px; position: relative; break-after: page; }
+    .page-menu { page: menu; width: 390px; height: 844px; position: relative; break-after: page; display: flex; }
+    .page-desc { page: desc; width: 640px; min-height: 1470px; padding: 44px 48px; background: #FAFAFA; color: #2A2A2A; }
+
+    section { position: relative; }
+    .marker {
+      position: absolute; top: 12px; right: 12px; z-index: 5;
+      width: 24px; height: 24px; border-radius: 50%;
+      background: #F2C14E; color: #1A1A1A; font-size: 12px; font-weight: 600;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .ph {
+      position: relative; background: #262626; border: 1px solid #3A3A3A; overflow: hidden;
+      background-image:
+        linear-gradient(to top right, transparent calc(50% - 0.5px), #3E3E3E calc(50% - 0.5px), #3E3E3E calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+        linear-gradient(to bottom right, transparent calc(50% - 0.5px), #3E3E3E calc(50% - 0.5px), #3E3E3E calc(50% + 0.5px), transparent calc(50% + 0.5px));
+    }
+    .ph-label { position: absolute; left: 10px; bottom: 8px; font-size: 11px; color: #8A8A8A; }
+    .line { height: 8px; border-radius: 4px; background: #3A3A3A; margin-top: 10px; }
+    .sq { width: 16px; height: 16px; border: 1.5px solid #9A9A9A; border-radius: 4px; flex-shrink: 0; }
+    .btn { height: 44px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0 18px; font-size: 14px; font-weight: 500; }
+    .btn-solid { background: #8B1E2B; color: #fff; }
+    .btn-outline { border: 1.5px solid #8B1E2B; color: #E8A0A8; }
+    .btn-subtle { border: 1.5px solid #4A4A4A; color: #E6E6E6; }
+    .link { color: #E6E6E6; font-size: 13px; font-weight: 500; text-decoration: underline; }
+    .note { font-size: 11px; color: #8A8A8A; margin-top: 8px; }
+    .pad { padding: 0 16px; }
+
+    /* 1 navbar */
+    .nav { height: 60px; display: flex; align-items: center; gap: 8px; padding: 0 12px 0 16px; border-bottom: 1px solid #2E2E2E; background: #161616; }
+    .logo { font-size: 24px; }
+    .logo i { font-style: normal; color: #D94A5A; }
+    .lang { margin-left: auto; height: 40px; border: 1px solid #3A3A3A; border-radius: 999px; display: flex; align-items: center; padding: 2px; font-size: 12px; font-weight: 600; }
+    .lang span { padding: 0 10px; height: 34px; display: flex; align-items: center; border-radius: 999px; color: #8A8A8A; }
+    .lang span.on { background: #8B1E2B; color: #fff; }
+    .icon-btn { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+    .icon-btn .circle { width: 18px; height: 18px; border: 1.5px dashed #9A9A9A; border-radius: 50%; }
+    .burger { width: 20px; display: grid; gap: 4px; }
+    .burger b { height: 2px; background: #E6E6E6; border-radius: 1px; }
+
+    /* 2 carousel */
+    .carousel-wf { margin: 20px 16px 0; height: 300px; border-radius: 16px; }
+    .caption { position: absolute; left: 12px; bottom: 34px; background: rgba(0,0,0,.6); border-radius: 10px; padding: 8px 12px; }
+    .caption b { display: block; font-size: 14px; font-weight: 500; }
+    .caption small { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: #BDBDBD; }
+    .arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border: 1px solid #8A8A8A; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; background: rgba(0,0,0,.35); }
+    .dots { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 5px; }
+    .dots span { width: 20px; height: 3px; border-radius: 2px; background: #6A6A6A; }
+    .dots span.on { background: #D94A5A; }
+
+    /* 3 intro */
+    .portrait { width: 240px; height: 240px; border-radius: 16px; }
+    h1.serif { font-size: 38px; line-height: 1.05; margin: 22px 0 6px; }
+    .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+
+    /* 4 cards */
+    .card { border: 1px solid #333; border-radius: 16px; background: #1A1A1A; padding: 18px; position: relative; }
+    .card h3 { font-size: 24px; margin: 10px 0 6px; }
+    .ico { width: 40px; height: 40px; border-radius: 12px; background: #3A1E22; display: flex; align-items: center; justify-content: center; }
+    .ico .sq { border-color: #D94A5A; width: 14px; height: 14px; }
+    .card p { margin: 0; font-size: 13px; color: #9A9A9A; }
+    .row { display: flex; justify-content: space-between; font-size: 13px; padding: 9px 0; border-top: 1px solid #333; }
+    .row span:last-child { color: #8A8A8A; }
+    .card .go { font-size: 13px; color: #D94A5A; font-weight: 500; margin-top: 14px; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+    .card.img { background: #262626; border-color: #3A3A3A; }
+    .card.img .go { color: #fff; }
+
+    /* 5 music */
+    .band { background: #1C1C1C; border-top: 1px solid #2E2E2E; border-bottom: 1px solid #2E2E2E; padding: 36px 0 32px; margin-top: 44px; }
+    h2.serif { font-size: 30px; line-height: 1.1; margin: 0 0 18px; }
+    .video { height: 200px; border-radius: 14px; }
+    .play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52px; height: 36px; border-radius: 10px; background: #EDEDED; color: #111; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+
+    /* 6 cta */
+    .cta { margin: 40px 16px 0; border: 1px solid #333; border-left: 4px solid #8B1E2B; border-radius: 16px; background: #1A1A1A; padding: 24px 20px; position: relative; }
+
+    /* 7 footer */
+    .footer { margin-top: 44px; background: #0B0B0B; border-top: 1px solid #2E2E2E; padding: 26px 16px 30px; text-align: center; }
+    .icons { display: flex; justify-content: center; gap: 12px; margin-top: 14px; }
+    .icons .sq { width: 20px; height: 20px; }
+
+    /* 8 offcanvas */
+    .dim { width: 70px; background: #050505; color: #9A9A9A; font-size: 11px; padding: 18px 10px; }
+    .panel { flex: 1; background: #1A1A1A; border-left: 1px solid #333; padding: 18px 16px; display: flex; flex-direction: column; position: relative; }
+    .panel-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+    .close { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+    .item { display: flex; align-items: center; gap: 14px; height: 50px; padding: 0 14px; border-radius: 12px; font-size: 17px; font-weight: 500; color: #BDBDBD; }
+    .item.on { background: #2A2A2A; color: #fff; }
+    .item.on .sq { border-color: #D94A5A; }
+    .panel-foot { margin-top: auto; border-top: 1px solid #333; padding-top: 18px; }
+    .kv { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #9A9A9A; }
+
+    /* description page */
+    .page-desc h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 38px; margin: 0 0 12px; color: #1A1A1A; }
+    .page-desc h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 26px; margin: 28px 0 10px; color: #1A1A1A; }
+    .page-desc p, .page-desc li, .page-desc td { font-size: 13px; line-height: 1.55; }
+    .page-desc ol { list-style: none; padding: 0; margin: 0; }
+    .page-desc li { display: flex; gap: 12px; margin-bottom: 10px; }
+    .page-desc li .marker { position: static; flex-shrink: 0; margin-top: 1px; }
+    .page-desc table { width: 100%; border-collapse: collapse; }
+    .page-desc td { border-bottom: 1px solid #E2E2E2; padding: 7px 8px 7px 0; vertical-align: top; }
+    .page-desc td:first-child { width: 150px; font-weight: 500; }
+  </style>
+</head>
+<body>
+
+  <!-- Strana 1: mobilní homepage (390 px) -->
+  <div class="page-mobile">
+    <section class="nav">
+      <span class="logo serif">Samuel Žárský<i>.</i></span>
+      <span class="lang"><span class="on">CZ</span><span>EN</span></span>
+      <span class="icon-btn"><span class="circle"></span></span>
+      <span class="icon-btn"><span class="burger"><b></b><b></b><b></b></span></span>
+      <span class="marker" style="top: 18px; left: 160px; right: auto;">1</span>
+    </section>
+
+    <section>
+      <div class="carousel-wf ph">
+        <span class="marker">2</span>
+        <span class="arrow" style="left: 10px;">‹</span>
+        <span class="arrow" style="right: 10px;">›</span>
+        <div class="caption"><b>Název fotky</b><small>Kategorie</small></div>
+        <div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div class="pad" style="display: flex; justify-content: center; margin-top: 14px;">
+        <span class="btn btn-subtle" style="height: 40px; font-size: 13px;"><span class="sq" style="width: 14px; height: 14px;"></span>Zobrazit celou galerii →</span>
+      </div>
+      <div class="pad note" style="text-align: center;">Fotky z galerie, celé (neořezané) · klik → modal s detailem</div>
+    </section>
+
+    <section class="pad" style="margin-top: 40px;">
+      <span class="marker" style="top: 0;">3</span>
+      <div class="portrait ph"><span class="ph-label">Portrét</span></div>
+      <h1 class="serif">Ahoj, jsem Samuel. Vyvíjím VR aplikace.</h1>
+      <div class="line" style="width: 100%;"></div>
+      <div class="line" style="width: 92%;"></div>
+      <div class="line" style="width: 70%;"></div>
+      <div class="btns">
+        <span class="btn btn-solid"><span class="sq" style="border-color: #fff;"></span>Moje projekty</span>
+        <span class="btn btn-outline"><span class="sq" style="border-color: #E8A0A8;"></span>GitHub</span>
+      </div>
+    </section>
+
+    <section class="pad" style="margin-top: 40px;">
+      <span class="marker" style="top: -12px;">4</span>
+      <div class="card">
+        <div class="ico"><span class="sq"></span></div>
+        <h3 class="serif">Projekty</h3>
+        <p>API v .NET, Blazor a React, VR aplikace v Unity</p>
+        <div style="margin-top: 10px;">
+          <div class="row"><span>Viademy</span><span>VR · Unity</span></div>
+          <div class="row"><span>GitHub</span><span>.NET · React · Blazor</span></div>
+          <div class="row"><span>Škola</span><span>C# · Unity</span></div>
+        </div>
+        <div class="go">Zobrazit projekty →</div>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <div class="ico"><span class="sq"></span></div>
+          <h3 class="serif">Hudba</h3>
+          <p>Klavír · harfa · kytara</p>
+          <div class="go">Poslechnout →</div>
+        </div>
+        <div class="card img ph">
+          <div class="ico"><span class="sq"></span></div>
+          <h3 class="serif">Foto</h3>
+          <p style="color: #BDBDBD;">Fotka jako pozadí</p>
+          <div class="go">Galerie →</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <span class="marker">5</span>
+      <div class="pad">
+        <h2 class="serif">Nejnovější cover na harfu</h2>
+        <div class="video ph"><span class="play">▶</span></div>
+        <div class="note">YouTube embed (16:9, responzivní poměr)</div>
+        <div style="font-size: 18px; font-weight: 600; margin-top: 18px;">Shallow</div>
+        <div class="line" style="width: 95%;"></div>
+        <div class="line" style="width: 80%;"></div>
+        <div class="btns" style="align-items: center;">
+          <span class="btn btn-outline"><span class="sq" style="border-color: #E8A0A8;"></span>Všechna hudba</span>
+          <span class="link">Instagram</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <span class="marker">6</span>
+      <h2 class="serif" style="margin-bottom: 6px;">Pojďme spolupracovat</h2>
+      <div class="line" style="width: 90%;"></div>
+      <div class="line" style="width: 64%;"></div>
+      <div class="btn btn-solid" style="display: flex; margin-top: 20px;"><span class="sq" style="border-color: #fff;"></span>Napište mi</div>
+    </section>
+
+    <section class="footer">
+      <span class="marker">7</span>
+      <div class="logo serif">Samuel Žárský<i>.</i></div>
+      <div class="note" style="margin-top: 6px;">© 2026 Samuel Žárský · Vývojář, hudebník, fotograf</div>
+      <div class="icons"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="sq"></span></div>
+      <div class="note">GitHub · YouTube · Instagram · e-mail</div>
+    </section>
+  </div>
+
+  <!-- Strana 2: otevřené mobilní menu (offcanvas) -->
+  <div class="page-menu">
+    <div class="dim">ztmavená stránka</div>
+    <div class="panel">
+      <span class="marker" style="top: 26px; right: 70px;">8</span>
+      <div class="panel-head">
+        <span class="logo serif">Samuel Žárský<i>.</i></span>
+        <span class="close">×</span>
+      </div>
+      <div class="item on"><span class="sq"></span>Domů</div>
+      <div class="item"><span class="sq"></span>O mně</div>
+      <div class="item"><span class="sq"></span>Projekty</div>
+      <div class="item"><span class="sq"></span>Fotografie</div>
+      <div class="item"><span class="sq"></span>Hudba</div>
+      <div class="item"><span class="sq"></span>Kontakt</div>
+      <div class="panel-foot">
+        <div class="kv">Jazyk <span class="lang" style="margin: 0;"><span class="on">CZ</span><span>EN</span></span></div>
+        <div class="kv">Motiv <span class="icon-btn"><span class="circle"></span></span></div>
+        <div class="icons" style="justify-content: flex-start;"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="sq"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Strana 3: popis -->
+  <div class="page-desc">
+    <h1>Homepage wireframe – structure</h1>
+    <p>Personal portfolio of Samuel Žárský – developer, musician and photographer. Built with Bootstrap 5.3, custom CSS and vanilla JavaScript. Dark theme with a dark-red accent (light theme available), content in Czech with a CZ / EN language switch. The wireframe shows the homepage on a smartphone (390 px) and the open mobile menu.</p>
+
+    <h2>Elements</h2>
+    <ol>
+      <li><span class="marker">1</span><span><b>Header / navbar.</b> Styled text logo "Samuel Žárský." on the left, CZ / EN language switch, dark / light theme switch and a hamburger button that opens the menu. Sticky, semi-transparent with a blurred background.</span></li>
+      <li><span class="marker">2</span><span><b>Carousel.</b> Directly under the logo and menu. Rotating selection of photos from my gallery, shown whole (not cropped) in a rounded box. Over each photo a small caption with its title and category, prev / next arrows and indicators. Tapping a photo opens a modal with details (place, date, camera settings). Below it a button to the full gallery.</span></li>
+      <li><span class="marker">3</span><span><b>Intro.</b> Square portrait photo, heading "Ahoj, jsem Samuel. Vyvíjím VR aplikace." and two sentences about me. Two call-to-action buttons in different styles: solid "Moje projekty" and outline "GitHub" with an icon.</span></li>
+      <li><span class="marker">4</span><span><b>Navigation cards.</b> Wide card Projekty (Viademy, GitHub, school projects) and two smaller cards side by side: Hudba (piano, harp, guitar) and Foto (with a photo as background). Each card links to its page.</span></li>
+      <li><span class="marker">5</span><span><b>Music highlight.</b> Slightly lighter band with my latest harp cover as a YouTube embed in a responsive 16:9 box, a short text, an outline button to the Music page and an Instagram link.</span></li>
+      <li><span class="marker">6</span><span><b>Contact call-to-action.</b> Highlighted box with an accent border, a short invitation and an accent button "Napište mi" leading to the contact form.</span></li>
+      <li><span class="marker">7</span><span><b>Footer.</b> Darkest background, logo, copyright and icon links to GitHub, YouTube, Instagram and e-mail.</span></li>
+      <li><span class="marker">8</span><span><b>Mobile menu (offcanvas).</b> Slides in from the right over the dimmed page. Logo and close button, six items with icons (active page highlighted), language switch, theme switch and social icons at the bottom. All touch targets at least 44 px.</span></li>
+    </ol>
+
+    <h2>Pages (menu items)</h2>
+    <table>
+      <tr><td>Domů / Home</td><td>Carousel, buttons, navigation cards, YouTube embed, photo detail modal</td></tr>
+      <tr><td>O mně / About</td><td>Breadcrumb, portrait, bio, skills, timeline</td></tr>
+      <tr><td>Projekty / Projects</td><td>Breadcrumb, tabs (Work / Open source / School), project detail modal</td></tr>
+      <tr><td>Fotografie / Photography</td><td>Breadcrumb, category filter, masonry gallery with photo detail modal</td></tr>
+      <tr><td>Hudba / Music</td><td>Breadcrumb, tabs (Piano / Harp / Guitar), YouTube embeds, DataTable repertoire (50+ pieces)</td></tr>
+      <tr><td>Kontakt / Contact</td><td>Breadcrumb, form with 10+ fields, input groups, floating labels, Save button</td></tr>
+    </table>
+
+    <h2>Responsive behaviour</h2>
+    <table>
+      <tr><td>&lt; 768 px (phone)</td><td>One column, hamburger + offcanvas menu, stacked sections (shown in this wireframe)</td></tr>
+      <tr><td>768–991 px (tablet)</td><td>Two-column cards and music section, hamburger menu</td></tr>
+      <tr><td>≥ 992 px (desktop)</td><td>Full navbar with icons, 12-column grid, portrait next to the intro text</td></tr>
+    </table>
+  </div>
+
+</body>
+</html>

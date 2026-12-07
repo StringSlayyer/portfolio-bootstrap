@@ -9,6 +9,13 @@ const FOTKY = {
    }
   },
   {
+   "id": "polarni-zare",
+   "label": {
+    "cs": "Polární záře",
+    "en": "Aurora"
+   }
+  },
+  {
    "id": "priroda",
    "label": {
     "cs": "Příroda",
@@ -30,10 +37,10 @@ const FOTKY = {
    }
   },
   {
-   "id": "zatisi",
+   "id": "motorky",
    "label": {
-    "cs": "Zátiší",
-    "en": "Still life"
+    "cs": "Motorky",
+    "en": "Motorbikes"
    }
   }
  ],
@@ -94,6 +101,27 @@ const FOTKY = {
  "projekty": [],
  "gallery": [
   {
+   "src": "assets/img/galerie/zvirata/kocka.webp",
+   "w": 1067,
+   "h": 1600,
+   "thumb": "assets/img/galerie/zvirata/kocka-thumb.webp",
+   "tw": 400,
+   "th": 600,
+   "date": "2025-08-01",
+   "camera": "Canon EOS 4000D",
+   "lens": "EF-S18-55mm f/3.5-5.6 III",
+   "aperture": "f/4",
+   "shutter": "1/400 s",
+   "iso": 400,
+   "focal": "28 mm",
+   "id": "galerie-zvirata-kocka",
+   "title": {
+    "cs": "Kočka u okna",
+    "en": "Cat by the window"
+   },
+   "category": "zvirata"
+  },
+  {
    "src": "assets/img/galerie/mesto/img_2355.webp",
    "w": 1600,
    "h": 1067,
@@ -133,7 +161,6 @@ const FOTKY = {
     "cs": "Gotické okno",
     "en": "Gothic window"
    },
-   "featured": true,
    "category": "mesto"
   },
   {
@@ -218,6 +245,10 @@ const FOTKY = {
     "cs": "Střechy starého města",
     "en": "Old town rooftops"
    },
+   "place": {
+    "cs": "Olomouc",
+    "en": "Olomouc"
+   },
    "featured": true,
    "category": "mesto"
   },
@@ -240,6 +271,10 @@ const FOTKY = {
     "cs": "Věž nad střechami",
     "en": "Spire above the rooftops"
    },
+   "place": {
+    "cs": "Olomouc",
+    "en": "Olomouc"
+   },
    "category": "mesto"
   },
   {
@@ -260,6 +295,10 @@ const FOTKY = {
    "title": {
     "cs": "Gotická věž z dálky",
     "en": "Gothic spire from afar"
+   },
+   "place": {
+    "cs": "Olomouc",
+    "en": "Olomouc"
    },
    "category": "mesto"
   },
@@ -282,6 +321,10 @@ const FOTKY = {
     "cs": "Průčelí katedrály",
     "en": "Cathedral facade"
    },
+   "place": {
+    "cs": "Olomouc",
+    "en": "Olomouc"
+   },
    "category": "mesto"
   },
   {
@@ -303,7 +346,10 @@ const FOTKY = {
     "cs": "Kamenní světci",
     "en": "Stone saints"
    },
-   "featured": true,
+   "place": {
+    "cs": "Olomouc",
+    "en": "Olomouc"
+   },
    "category": "mesto"
   },
   {
@@ -342,8 +388,8 @@ const FOTKY = {
    "focal": "18 mm",
    "id": "galerie-noc-img_1589",
    "title": {
-    "cs": "Hvězdné nebe",
-    "en": "Starry sky"
+    "cs": "Hvězdné nebe s meteorem",
+    "en": "Starry sky with a meteor"
    },
    "category": "noc"
   },
@@ -408,7 +454,6 @@ const FOTKY = {
     "cs": "Západ slunce v trávě",
     "en": "Sunset through the grass"
    },
-   "featured": true,
    "category": "noc"
   },
   {
@@ -444,64 +489,6 @@ const FOTKY = {
    "title": {
     "cs": "Suché listí",
     "en": "Dry leaves"
-   },
-   "category": "priroda"
-  },
-  {
-   "src": "assets/img/galerie/zatisi/img_5162.webp",
-   "w": 1600,
-   "h": 1067,
-   "thumb": "assets/img/galerie/zatisi/img_5162-thumb.webp",
-   "tw": 600,
-   "th": 400,
-   "date": "2022-02-13",
-   "camera": "Canon EOS 4000D",
-   "lens": "EF-S18-55mm f/3.5-5.6 III",
-   "aperture": "f/9",
-   "shutter": "1/500 s",
-   "iso": 100,
-   "focal": "47 mm",
-   "id": "galerie-zatisi-img_5162",
-   "title": {
-    "cs": "Citrony v misce",
-    "en": "Lemons in a bowl"
-   },
-   "category": "zatisi"
-  },
-  {
-   "src": "assets/img/galerie/zatisi/img_5179.webp",
-   "w": 1600,
-   "h": 1067,
-   "thumb": "assets/img/galerie/zatisi/img_5179-thumb.webp",
-   "tw": 600,
-   "th": 400,
-   "date": "2022-02-13",
-   "camera": "Canon EOS 4000D",
-   "lens": "EF-S18-55mm f/3.5-5.6 III",
-   "aperture": "f/4.5",
-   "shutter": "1/80 s",
-   "iso": 800,
-   "focal": "29 mm",
-   "id": "galerie-zatisi-img_5179",
-   "title": {
-    "cs": "Citron na modré látce",
-    "en": "Lemon on blue fabric"
-   },
-   "featured": true,
-   "category": "zatisi"
-  },
-  {
-   "src": "assets/img/galerie/priroda/img_20220124_142221.webp",
-   "w": 1600,
-   "h": 738,
-   "thumb": "assets/img/galerie/priroda/img_20220124_142221-thumb.webp",
-   "tw": 600,
-   "th": 277,
-   "date": "2022-01-24",
-   "id": "galerie-priroda-img_20220124_142221",
-   "title": {
-    "cs": "Strom na zasněženém poli",
-    "en": "Tree in a snowy field"
    },
    "category": "priroda"
   },
@@ -545,7 +532,6 @@ const FOTKY = {
     "cs": "Rybíz v protisvětle",
     "en": "Currants against the sun"
    },
-   "featured": true,
    "category": "priroda"
   },
   {
@@ -576,7 +562,6 @@ const FOTKY = {
     "cs": "Hřib v mechu",
     "en": "Mushroom in the moss"
    },
-   "featured": true,
    "category": "priroda"
   },
   {
@@ -620,7 +605,6 @@ const FOTKY = {
     "cs": "Fialový květ",
     "en": "Purple bloom"
    },
-   "featured": true,
    "category": "priroda"
   },
   {
@@ -642,8 +626,261 @@ const FOTKY = {
     "cs": "Miky s plyšákem",
     "en": "Miky with a plush toy"
    },
-   "featured": true,
    "category": "zvirata"
+  },
+  {
+   "src": "assets/img/galerie/mesto/ig-vanocni-ulice.webp",
+   "w": 1440,
+   "h": 972,
+   "thumb": "assets/img/galerie/mesto/ig-vanocni-ulice-thumb.webp",
+   "tw": 600,
+   "th": 405,
+   "id": "galerie-mesto-ig-vanocni-ulice",
+   "title": {
+    "cs": "Vánoční světla na ulici",
+    "en": "Christmas lights on the street"
+   },
+   "category": "mesto"
+  },
+  {
+   "src": "assets/img/galerie/mesto/ig-vez.webp",
+   "w": 1080,
+   "h": 720,
+   "thumb": "assets/img/galerie/mesto/ig-vez-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-mesto-ig-vez",
+   "title": {
+    "cs": "Věž pod bouřkovým nebem",
+    "en": "Tower under a stormy sky"
+   },
+   "category": "mesto"
+  },
+  {
+   "src": "assets/img/galerie/mesto/ig-zamek.webp",
+   "w": 1080,
+   "h": 607,
+   "thumb": "assets/img/galerie/mesto/ig-zamek-thumb.webp",
+   "tw": 600,
+   "th": 337,
+   "id": "galerie-mesto-ig-zamek",
+   "title": {
+    "cs": "Zámek nad lesy",
+    "en": "Castle above the forest"
+   },
+   "category": "mesto"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-1.webp",
+   "w": 1285,
+   "h": 1600,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-1-thumb.webp",
+   "tw": 482,
+   "th": 600,
+   "id": "galerie-motorky-ig-motorka-1",
+   "title": {
+    "cs": "Motorkář na polní cestě",
+    "en": "Rider on a dirt road"
+   },
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-2.webp",
+   "w": 1440,
+   "h": 959,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-2-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-motorky-ig-motorka-2",
+   "title": {
+    "cs": "V pohybu",
+    "en": "In motion"
+   },
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-3.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-3-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-motorky-ig-motorka-3",
+   "title": {
+    "cs": "BMW na letišti",
+    "en": "BMW on the runway"
+   },
+   "featured": true,
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-4.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-4-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-motorky-ig-motorka-4",
+   "title": {
+    "cs": "Enduro v lese",
+    "en": "Enduro in the forest"
+   },
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-5.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-5-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-motorky-ig-motorka-5",
+   "title": {
+    "cs": "Enduro na lesní cestě",
+    "en": "Enduro on a forest path"
+   },
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-6.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-6-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-motorky-ig-motorka-6",
+   "title": {
+    "cs": "Roztočené kolo",
+    "en": "Spinning wheel"
+   },
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-7.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-7-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-motorky-ig-motorka-7",
+   "title": {
+    "cs": "Skok na motokrosce",
+    "en": "Motocross jump"
+   },
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-8.webp",
+   "w": 1440,
+   "h": 1062,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-8-thumb.webp",
+   "tw": 600,
+   "th": 443,
+   "id": "galerie-motorky-ig-motorka-8",
+   "title": {
+    "cs": "Yamaha při západu slunce",
+    "en": "Yamaha at sunset"
+   },
+   "featured": true,
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/motorky/ig-motorka-9.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/motorky/ig-motorka-9-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-motorky-ig-motorka-9",
+   "title": {
+    "cs": "Dvě motorky",
+    "en": "Two motorbikes"
+   },
+   "category": "motorky"
+  },
+  {
+   "src": "assets/img/galerie/noc/ig-blesk.webp",
+   "w": 1080,
+   "h": 720,
+   "thumb": "assets/img/galerie/noc/ig-blesk-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-noc-ig-blesk",
+   "title": {
+    "cs": "Blesk v noční bouřce",
+    "en": "Lightning in a night storm"
+   },
+   "category": "noc"
+  },
+  {
+   "src": "assets/img/galerie/noc/ig-mlecna-draha-1.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/noc/ig-mlecna-draha-1-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-noc-ig-mlecna-draha-1",
+   "title": {
+    "cs": "Mléčná dráha nad obzorem",
+    "en": "Milky Way above the horizon"
+   },
+   "category": "noc"
+  },
+  {
+   "src": "assets/img/galerie/noc/ig-mlecna-draha-2.webp",
+   "w": 1280,
+   "h": 1600,
+   "thumb": "assets/img/galerie/noc/ig-mlecna-draha-2-thumb.webp",
+   "tw": 480,
+   "th": 600,
+   "id": "galerie-noc-ig-mlecna-draha-2",
+   "title": {
+    "cs": "Mléčná dráha nad stromy",
+    "en": "Milky Way above the trees"
+   },
+   "category": "noc"
+  },
+  {
+   "src": "assets/img/galerie/noc/ig-mlecna-draha-3.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/noc/ig-mlecna-draha-3-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-noc-ig-mlecna-draha-3",
+   "title": {
+    "cs": "Mléčná dráha a koruna stromu",
+    "en": "Milky Way and a treetop"
+   },
+   "category": "noc"
+  },
+  {
+   "src": "assets/img/galerie/noc/ig-orion.webp",
+   "w": 1080,
+   "h": 719,
+   "thumb": "assets/img/galerie/noc/ig-orion-thumb.webp",
+   "tw": 600,
+   "th": 399,
+   "id": "galerie-noc-ig-orion",
+   "title": {
+    "cs": "Souhvězdí Orion",
+    "en": "Orion constellation"
+   },
+   "category": "noc"
+  },
+  {
+   "src": "assets/img/galerie/noc/ig-star-trails-2.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/noc/ig-star-trails-2-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-noc-ig-star-trails-2",
+   "title": {
+    "cs": "Star trails za soumraku",
+    "en": "Star trails at dusk"
+   },
+   "category": "noc"
   },
   {
    "src": "assets/img/galerie/noc/img_1489-edit.webp",
@@ -657,7 +894,6 @@ const FOTKY = {
     "cs": "Mléčná dráha nad lesem",
     "en": "Milky Way above the forest"
    },
-   "featured": true,
    "category": "noc"
   },
   {
@@ -689,6 +925,278 @@ const FOTKY = {
    },
    "featured": true,
    "category": "noc"
+  },
+  {
+   "src": "assets/img/galerie/polarni-zare/ig-polarni-zare-1.webp",
+   "w": 1600,
+   "h": 1067,
+   "thumb": "assets/img/galerie/polarni-zare/ig-polarni-zare-1-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-polarni-zare-ig-polarni-zare-1",
+   "title": {
+    "cs": "Polární záře nad věží",
+    "en": "Aurora above the tower"
+   },
+   "featured": true,
+   "category": "polarni-zare"
+  },
+  {
+   "src": "assets/img/galerie/polarni-zare/ig-polarni-zare-2.webp",
+   "w": 1600,
+   "h": 1067,
+   "thumb": "assets/img/galerie/polarni-zare/ig-polarni-zare-2-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-polarni-zare-ig-polarni-zare-2",
+   "title": {
+    "cs": "Zelená a růžová záře",
+    "en": "Green and pink aurora"
+   },
+   "featured": true,
+   "category": "polarni-zare"
+  },
+  {
+   "src": "assets/img/galerie/polarni-zare/ig-polarni-zare-3.webp",
+   "w": 1600,
+   "h": 1067,
+   "thumb": "assets/img/galerie/polarni-zare/ig-polarni-zare-3-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-polarni-zare-ig-polarni-zare-3",
+   "title": {
+    "cs": "Polární záře a osamělý strom",
+    "en": "Aurora and a lone tree"
+   },
+   "category": "polarni-zare"
+  },
+  {
+   "src": "assets/img/galerie/polarni-zare/ig-polarni-zare-4.webp",
+   "w": 1600,
+   "h": 1067,
+   "thumb": "assets/img/galerie/polarni-zare/ig-polarni-zare-4-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-polarni-zare-ig-polarni-zare-4",
+   "title": {
+    "cs": "Polární záře mezi stromy",
+    "en": "Aurora between the trees"
+   },
+   "category": "polarni-zare"
+  },
+  {
+   "src": "assets/img/galerie/polarni-zare/ig-polarni-zare-5.webp",
+   "w": 1600,
+   "h": 1067,
+   "thumb": "assets/img/galerie/polarni-zare/ig-polarni-zare-5-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-polarni-zare-ig-polarni-zare-5",
+   "title": {
+    "cs": "Fialové nebe nad věží",
+    "en": "Purple sky above the tower"
+   },
+   "category": "polarni-zare"
+  },
+  {
+   "src": "assets/img/galerie/priroda/ig-chrastavec.webp",
+   "w": 1080,
+   "h": 720,
+   "thumb": "assets/img/galerie/priroda/ig-chrastavec-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-priroda-ig-chrastavec",
+   "title": {
+    "cs": "Fialový luční květ",
+    "en": "Purple meadow flower"
+   },
+   "category": "priroda"
+  },
+  {
+   "src": "assets/img/galerie/priroda/ig-kapka.webp",
+   "w": 1080,
+   "h": 810,
+   "thumb": "assets/img/galerie/priroda/ig-kapka-thumb.webp",
+   "tw": 600,
+   "th": 450,
+   "id": "galerie-priroda-ig-kapka",
+   "title": {
+    "cs": "Kapka a duha",
+    "en": "Droplet and rainbow"
+   },
+   "category": "priroda"
+  },
+  {
+   "src": "assets/img/galerie/priroda/ig-kvet-broskvone.webp",
+   "w": 1080,
+   "h": 1080,
+   "thumb": "assets/img/galerie/priroda/ig-kvet-broskvone-thumb.webp",
+   "tw": 600,
+   "th": 600,
+   "id": "galerie-priroda-ig-kvet-broskvone",
+   "title": {
+    "cs": "Květy broskvoně",
+    "en": "Peach blossoms"
+   },
+   "category": "priroda"
+  },
+  {
+   "src": "assets/img/galerie/priroda/ig-les-slunce.webp",
+   "w": 1080,
+   "h": 720,
+   "thumb": "assets/img/galerie/priroda/ig-les-slunce-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-priroda-ig-les-slunce",
+   "title": {
+    "cs": "Slunce mezi stromy",
+    "en": "Sun through the trees"
+   },
+   "category": "priroda"
+  },
+  {
+   "src": "assets/img/galerie/priroda/ig-potok.webp",
+   "w": 1080,
+   "h": 720,
+   "thumb": "assets/img/galerie/priroda/ig-potok-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-priroda-ig-potok",
+   "title": {
+    "cs": "Potok v lese",
+    "en": "Forest creek"
+   },
+   "category": "priroda"
+  },
+  {
+   "src": "assets/img/galerie/priroda/ig-zapad-slunce-1.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/priroda/ig-zapad-slunce-1-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-priroda-ig-zapad-slunce-1",
+   "title": {
+    "cs": "Západ slunce za trávou",
+    "en": "Sunset behind the grass"
+   },
+   "featured": true,
+   "category": "priroda"
+  },
+  {
+   "src": "assets/img/galerie/priroda/ig-zapad-slunce-2.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/priroda/ig-zapad-slunce-2-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-priroda-ig-zapad-slunce-2",
+   "title": {
+    "cs": "Slunce v dlani",
+    "en": "Sun in the palm"
+   },
+   "category": "priroda"
+  },
+  {
+   "src": "assets/img/galerie/zvirata/ig-jezek.webp",
+   "w": 1080,
+   "h": 609,
+   "thumb": "assets/img/galerie/zvirata/ig-jezek-thumb.webp",
+   "tw": 600,
+   "th": 338,
+   "id": "galerie-zvirata-ig-jezek",
+   "title": {
+    "cs": "Ježek v trávě",
+    "en": "Hedgehog in the grass"
+   },
+   "category": "zvirata"
+  },
+  {
+   "src": "assets/img/galerie/zvirata/ig-kote-1.webp",
+   "w": 1080,
+   "h": 810,
+   "thumb": "assets/img/galerie/zvirata/ig-kote-1-thumb.webp",
+   "tw": 600,
+   "th": 450,
+   "id": "galerie-zvirata-ig-kote-1",
+   "title": {
+    "cs": "Kotě v košíku",
+    "en": "Kitten in a basket"
+   },
+   "featured": true,
+   "category": "zvirata"
+  },
+  {
+   "src": "assets/img/galerie/zvirata/ig-motyl.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/zvirata/ig-motyl-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-zvirata-ig-motyl",
+   "title": {
+    "cs": "Babočka na květu",
+    "en": "Peacock butterfly on a flower"
+   },
+   "featured": true,
+   "category": "zvirata"
+  },
+  {
+   "src": "assets/img/galerie/zvirata/ig-pes-1.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/zvirata/ig-pes-1-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-zvirata-ig-pes-1",
+   "title": {
+    "cs": "Zlatý pes",
+    "en": "Golden dog"
+   },
+   "category": "zvirata"
+  },
+  {
+   "src": "assets/img/galerie/zvirata/ig-pes-2.webp",
+   "w": 1440,
+   "h": 1010,
+   "thumb": "assets/img/galerie/zvirata/ig-pes-2-thumb.webp",
+   "tw": 600,
+   "th": 421,
+   "id": "galerie-zvirata-ig-pes-2",
+   "title": {
+    "cs": "Border kolie v trávě",
+    "en": "Border collie in the grass"
+   },
+   "category": "zvirata"
+  },
+  {
+   "src": "assets/img/galerie/zvirata/ig-pes-3.webp",
+   "w": 1440,
+   "h": 959,
+   "thumb": "assets/img/galerie/zvirata/ig-pes-3-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-zvirata-ig-pes-3",
+   "title": {
+    "cs": "Pes ve skoku",
+    "en": "Dog mid-jump"
+   },
+   "category": "zvirata"
+  },
+  {
+   "src": "assets/img/galerie/zvirata/ig-pes-4.webp",
+   "w": 1440,
+   "h": 960,
+   "thumb": "assets/img/galerie/zvirata/ig-pes-4-thumb.webp",
+   "tw": 600,
+   "th": 400,
+   "id": "galerie-zvirata-ig-pes-4",
+   "title": {
+    "cs": "Chycený míč",
+    "en": "Catching the ball"
+   },
+   "featured": true,
+   "category": "zvirata"
   }
  ]
 };
